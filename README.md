@@ -6,6 +6,10 @@ desconocida sobrevive, doma animales y levanta un imperio.
 🎮 **[Juega gratis en el navegador](https://kingdom.produccioneschafas.com)** ·
 🌐 **[produccioneschafas.com](https://produccioneschafas.com)**
 
+![Fogata junto al agua](capturas/fogata.jpg)
+
+![Domando monos](capturas/monos.jpg)
+
 ## Correr
 
 ```
