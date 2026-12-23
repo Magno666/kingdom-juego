@@ -1,0 +1,760 @@
+{
+  "flint_tools": {
+    "name": "Herramientas de pedernal",
+    "era": "piedra",
+    "ideas": [
+      "flint"
+    ],
+    "requires": [],
+    "cost": {
+      "flint": 2,
+      "wood": 2
+    },
+    "hours": 4,
+    "effect": "Hacha de piedra: talas al doble de rápido y picas piedra más rápido."
+  },
+  "cordage": {
+    "name": "Cordelería",
+    "era": "piedra",
+    "ideas": [
+      "fiber"
+    ],
+    "requires": [],
+    "cost": {
+      "fiber": 4
+    },
+    "hours": 3,
+    "effect": "Puedes fabricar cuerda. Tus trampas atrapan hasta 12 monos."
+  },
+  "basketry": {
+    "name": "Cestería",
+    "era": "piedra",
+    "ideas": [
+      "fiber"
+    ],
+    "requires": [
+      "cordage"
+    ],
+    "cost": {
+      "fiber": 4,
+      "rope": 2
+    },
+    "hours": 3,
+    "effect": "Cestas: tus monos cargan el doble en cada viaje."
+  },
+  "spear": {
+    "name": "Lanza",
+    "era": "piedra",
+    "ideas": [
+      "boar",
+      "jaguar"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "flint": 1,
+      "wood": 2
+    },
+    "hours": 3,
+    "effect": "Lanza: tócale a un jabalí para cazarlo (carne, piel, hueso). Te defiendes mejor del jaguar."
+  },
+  "palisade": {
+    "name": "Foso y empalizada",
+    "era": "piedra",
+    "ideas": [
+      "wood"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "wood": 6
+    },
+    "hours": 3,
+    "effect": "Muros (empalizada y piedra seca), puertas y fosos. Los muros detienen a los animales."
+  },
+  "pottery": {
+    "name": "Cerámica",
+    "era": "piedra",
+    "ideas": [
+      "clay"
+    ],
+    "requires": [],
+    "cost": {
+      "clay": 4
+    },
+    "hours": 5,
+    "effect": "Vasijas (junto al fuego): llevas agua contigo y bebes donde sea."
+  },
+  "herbalism": {
+    "name": "Hierbas medicinales",
+    "era": "piedra",
+    "ideas": [
+      "herbs"
+    ],
+    "requires": [],
+    "cost": {
+      "herbs": 3
+    },
+    "hours": 3,
+    "effect": "Ungüento: recuperas salud."
+  },
+  "bow": {
+    "name": "Arco",
+    "era": "piedra",
+    "ideas": [
+      "hide"
+    ],
+    "requires": [
+      "cordage",
+      "spear"
+    ],
+    "cost": {
+      "rope": 1,
+      "wood": 3
+    },
+    "hours": 4,
+    "effect": "Arco: cazas desde 6 casillas y fallas menos."
+  },
+  "smoking": {
+    "name": "Ahumado",
+    "era": "piedra",
+    "ideas": [
+      "meat"
+    ],
+    "requires": [
+      "spear"
+    ],
+    "cost": {
+      "wood": 4
+    },
+    "hours": 3,
+    "effect": "Carne seca (junto al fuego, 2 de carne): no se pudre y la comes donde sea."
+  },
+  "tanning": {
+    "name": "Curtido",
+    "era": "piedra",
+    "ideas": [
+      "hide"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "hide": 1
+    },
+    "hours": 3,
+    "effect": "Cuero (2 pieles) y armadura de cuero: los golpes te hacen 30% menos."
+  },
+  "whistle": {
+    "name": "Silbatos de hueso",
+    "era": "piedra",
+    "ideas": [
+      "bone"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "bone": 1
+    },
+    "hours": 2,
+    "effect": "Botón Silbar: eliges a quién llamas (monos, Robustos, gente, animales) y te siguen hasta que los regreses con 'Al trabajo'. Pelean contra quien te ataque; con 3 cerca, el jaguar no se atreve."
+  },
+  "cult": {
+    "name": "Culto",
+    "era": "piedra",
+    "ideas": [
+      "wood"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "wood": 4
+    },
+    "hours": 4,
+    "effect": "Tótem de tu rostro (12 madera): los cautivos se doman más rápido y tus monos aguantan un día más de hambre."
+  },
+  "agriculture": {
+    "name": "Agricultura",
+    "era": "piedra",
+    "ideas": [
+      "seeds"
+    ],
+    "requires": [],
+    "cost": {
+      "seeds": 2
+    },
+    "hours": 4,
+    "effect": "Sembrar (en Construir): una semilla en tierra libre da un arbusto de fruta en 3 días."
+  },
+  "corrals": {
+    "name": "Corrales",
+    "era": "piedra",
+    "ideas": [
+      "boar"
+    ],
+    "requires": [
+      "cordage"
+    ],
+    "cost": {
+      "wood": 4,
+      "rope": 2
+    },
+    "hours": 4,
+    "effect": "Corral (10 madera, 2 cuerdas) con fruta de cebo: atrapa jabalíes; en 2 días se doman, se crían y dan carne."
+  },
+  "honey": {
+    "name": "Melería",
+    "era": "piedra",
+    "ideas": [
+      "honey"
+    ],
+    "requires": [
+      "basketry"
+    ],
+    "cost": {
+      "fiber": 2
+    },
+    "hours": 2,
+    "effect": "Sacas panales con humo sin que te piquen: miel y cera. La miel es el cebo de los Robustos."
+  },
+  "predators": {
+    "name": "Doma de depredadores",
+    "era": "piedra",
+    "ideas": [
+      "jaguar"
+    ],
+    "requires": [
+      "corrals",
+      "whistle"
+    ],
+    "cost": {
+      "meat": 4
+    },
+    "hours": 4,
+    "effect": "Robas cachorros de jaguar (tócalos cuando la madre no esté) y los crías con carne. De adultos cuidan tu campamento e imponen terror."
+  },
+  "snakes": {
+    "name": "Criadero de serpientes",
+    "era": "piedra",
+    "ideas": [
+      "boa"
+    ],
+    "requires": [
+      "pottery"
+    ],
+    "cost": {
+      "rope": 1
+    },
+    "hours": 3,
+    "effect": "Atrapas boas con cuerda (tócalas) y las sueltas en tu foso con agua: se reproducen y matan a quien se acerque al foso."
+  },
+  "mining": {
+    "name": "Minería",
+    "era": "bronce",
+    "ideas": [
+      "strange_rock"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "stone": 4,
+      "wood": 2
+    },
+    "hours": 4,
+    "effect": "Reconoces las rocas extrañas y las picas: mineral de cobre y de estaño. Sin fundirlo no sirve."
+  },
+  "charcoal": {
+    "name": "Carbonera",
+    "era": "bronce",
+    "ideas": [
+      "clay"
+    ],
+    "requires": [
+      "pottery"
+    ],
+    "cost": {
+      "wood": 6
+    },
+    "hours": 3,
+    "effect": "Carbonera (6 arcilla, 4 piedra): convierte madera en carbón vegetal."
+  },
+  "bellows": {
+    "name": "Fuelle",
+    "era": "bronce",
+    "ideas": [
+      "leather"
+    ],
+    "requires": [
+      "tanning"
+    ],
+    "cost": {
+      "leather": 1
+    },
+    "hours": 3,
+    "effect": "Fuelles de piel: el horno se calienta lo suficiente para fundir metal."
+  },
+  "copper": {
+    "name": "Fundición de cobre",
+    "era": "bronce",
+    "ideas": [
+      "copper_ore"
+    ],
+    "requires": [
+      "mining",
+      "charcoal",
+      "bellows"
+    ],
+    "cost": {
+      "copper_ore": 2,
+      "charcoal": 2
+    },
+    "hours": 5,
+    "effect": "Horno de fundición (8 arcilla, 6 piedra): mineral de cobre + carbón = cobre. Herramientas de cobre: talas y picas mucho más rápido."
+  },
+  "bronze": {
+    "name": "Bronce",
+    "era": "bronce",
+    "ideas": [
+      "tin_ore"
+    ],
+    "requires": [
+      "copper"
+    ],
+    "cost": {
+      "copper": 1,
+      "tin_ore": 1
+    },
+    "hours": 6,
+    "effect": "Estaño + cobre = bronce. Armas de bronce: cazas y peleas mejor e impones más miedo."
+  },
+  "raft": {
+    "name": "Balsa",
+    "era": "piedra",
+    "ideas": [
+      "fiber"
+    ],
+    "requires": [
+      "cordage"
+    ],
+    "cost": {
+      "wood": 4,
+      "rope": 1
+    },
+    "hours": 3,
+    "effect": "Balsa (6 madera, 2 cuerdas), en la orilla: recorres el río. En el agua los jaguares no te alcanzan."
+  },
+  "canoe": {
+    "name": "Canoa",
+    "era": "piedra",
+    "ideas": [
+      "wood"
+    ],
+    "requires": [
+      "flint_tools",
+      "raft"
+    ],
+    "cost": {
+      "wood": 6
+    },
+    "hours": 4,
+    "effect": "Canoa (10 madera): más del doble de rápida que la balsa."
+  },
+  "roads": {
+    "name": "Caminos",
+    "era": "piedra",
+    "ideas": [
+      "stone"
+    ],
+    "requires": [
+      "flint_tools"
+    ],
+    "cost": {
+      "stone": 6
+    },
+    "hours": 3,
+    "effect": "Caminos de piedra (1 piedra por casilla): tú, tu gente y tus animales caminan mucho más rápido."
+  },
+  "wheel": {
+    "name": "Rueda",
+    "era": "hierro",
+    "ideas": [
+      "wood"
+    ],
+    "requires": [
+      "flint_tools",
+      "corrals"
+    ],
+    "cost": {
+      "wood": 6
+    },
+    "hours": 4,
+    "effect": "Carretas tiradas por jabalíes: si tienes un jabalí domado, tus trabajadores cargan el triple de madera y piedra por viaje."
+  },
+  "waterwheel": {
+    "name": "Rueda hidráulica",
+    "era": "hierro",
+    "ideas": [
+      "wood"
+    ],
+    "requires": [
+      "wheel",
+      "palisade"
+    ],
+    "cost": {
+      "wood": 8,
+      "rope": 2
+    },
+    "hours": 5,
+    "effect": "Rueda hidráulica (12 madera, 2 cuerdas) en el río: mueve fuelles solos. Los hornos a 8 casillas funden el doble de rápido; sin ella no hay hierro."
+  },
+  "lime": {
+    "name": "Cal y mortero",
+    "era": "hierro",
+    "ideas": [
+      "limestone"
+    ],
+    "requires": [
+      "charcoal"
+    ],
+    "cost": {
+      "limestone": 2
+    },
+    "hours": 4,
+    "effect": "Cal (caliza + carbón en la carbonera) y muralla con mortero (3 piedra + 1 cal): no se quema y aguanta todo."
+  },
+  "iron": {
+    "name": "Siderurgia",
+    "era": "hierro",
+    "ideas": [
+      "iron_ore"
+    ],
+    "requires": [
+      "copper",
+      "waterwheel"
+    ],
+    "cost": {
+      "iron_ore": 2,
+      "coal": 2
+    },
+    "hours": 6,
+    "effect": "Hierro: mineral de hierro + carbón en un horno junto a una rueda hidráulica."
+  },
+  "smithing": {
+    "name": "Herrería",
+    "era": "hierro",
+    "ideas": [
+      "iron"
+    ],
+    "requires": [
+      "iron"
+    ],
+    "cost": {
+      "iron": 2
+    },
+    "hours": 5,
+    "effect": "Herramientas, armas y armadura de hierro, y cadenas (los cautivos se doman más rápido)."
+  },
+  "steel": {
+    "name": "Acero",
+    "era": "hierro",
+    "ideas": [
+      "kaolin"
+    ],
+    "requires": [
+      "smithing"
+    ],
+    "cost": {
+      "kaolin": 4,
+      "coal": 2
+    },
+    "hours": 8,
+    "effect": "Horno forrado de arcilla blanca: hierro + carbón mineral = acero. Armas y armadura de acero, lo mejor del continente."
+  },
+  "glass": {
+    "name": "Vidrio",
+    "era": "polvora",
+    "ideas": [
+      "quartz"
+    ],
+    "requires": [
+      "iron"
+    ],
+    "cost": {
+      "quartz": 2,
+      "charcoal": 2
+    },
+    "hours": 5,
+    "effect": "Cuarzo + carbón en el horno = vidrio."
+  },
+  "optics": {
+    "name": "Óptica",
+    "era": "polvora",
+    "ideas": [
+      "glass"
+    ],
+    "requires": [
+      "glass"
+    ],
+    "cost": {
+      "glass": 2
+    },
+    "hours": 5,
+    "effect": "Catalejo (2 vidrio, 1 cobre): con él ves mucho más lejos."
+  },
+  "compass": {
+    "name": "Brújula",
+    "era": "polvora",
+    "ideas": [
+      "magnetite"
+    ],
+    "requires": [
+      "smithing"
+    ],
+    "cost": {
+      "magnetite": 1,
+      "iron": 1
+    },
+    "hours": 4,
+    "effect": "Brújula (magnetita + hierro): sin ella no te atreves a salir a mar abierto."
+  },
+  "saltpeter": {
+    "name": "Química del salitre",
+    "era": "polvora",
+    "ideas": [
+      "saltpeter"
+    ],
+    "requires": [
+      "mining",
+      "pottery"
+    ],
+    "cost": {
+      "saltpeter": 2
+    },
+    "hours": 5,
+    "effect": "Reconoces y sacas el salitre de las cuevas y cañones."
+  },
+  "gunpowder": {
+    "name": "Pólvora",
+    "era": "polvora",
+    "ideas": [
+      "sulfur"
+    ],
+    "requires": [
+      "saltpeter",
+      "charcoal"
+    ],
+    "cost": {
+      "saltpeter": 1,
+      "sulfur": 1,
+      "charcoal": 1
+    },
+    "hours": 6,
+    "effect": "Salitre + azufre + carbón = pólvora. Toca tu tótem para el milagro de fuego (3 pólvora)."
+  },
+  "arquebus": {
+    "name": "Arcabuz",
+    "era": "polvora",
+    "ideas": [
+      "gunpowder"
+    ],
+    "requires": [
+      "gunpowder",
+      "smithing"
+    ],
+    "cost": {
+      "iron": 2,
+      "gunpowder": 2
+    },
+    "hours": 6,
+    "effect": "Arcabuz (3 hierro, 2 madera): disparas a 8 casillas, aciertas casi siempre (1 pólvora por disparo) y das terror."
+  },
+  "cannon": {
+    "name": "Cañón",
+    "era": "polvora",
+    "ideas": [
+      "gunpowder"
+    ],
+    "requires": [
+      "gunpowder",
+      "bronze"
+    ],
+    "cost": {
+      "bronze": 2,
+      "gunpowder": 2
+    },
+    "hours": 8,
+    "effect": "Cañón de bronce (6 bronce, 4 madera): dispara solo a los guerreros que se acerquen a 10 casillas (usa tu pólvora)."
+  },
+  "medicine": {
+    "name": "Medicina",
+    "era": "hierro",
+    "ideas": [
+      "quina"
+    ],
+    "requires": [
+      "herbalism"
+    ],
+    "cost": {
+      "quina": 2,
+      "herbs": 2
+    },
+    "hours": 5,
+    "effect": "Medicina (1 quina + 1 hierba = 2): cura la fiebre y las heridas infectadas. La quina sale de un árbol raro de los valles húmedos."
+  },
+  "horses": {
+    "name": "Doma de caballos",
+    "era": "bronce",
+    "ideas": [
+      "horse"
+    ],
+    "requires": [
+      "corrals",
+      "cordage"
+    ],
+    "cost": {
+      "rope": 3,
+      "fruit": 10
+    },
+    "hours": 6,
+    "effect": "Los caballos salvajes de las Llanuras del Norte caen en tus corrales (cebo de fruta). Domados: los montas (vas más del doble de rápido e intimidas), tiran de las carretas (4 veces la carga con la Rueda) y pelean en tu ejército."
+  },
+  "navigation": {
+    "name": "Navegación de altura",
+    "era": "polvora",
+    "ideas": [],
+    "requires": [
+      "compass",
+      "canoe"
+    ],
+    "cost": {
+      "rope": 4,
+      "hard_resin": 2
+    },
+    "hours": 6,
+    "effect": "Velero: casco calafateado con resina, velas de fibra y brújula. Cruza el mar abierto (balsas y canoas no pueden)."
+  },
+  "gears": {
+    "name": "Engranajes",
+    "era": "vapor",
+    "ideas": [],
+    "requires": [
+      "steel",
+      "wheel"
+    ],
+    "cost": {
+      "iron": 3,
+      "steel": 1
+    },
+    "hours": 6,
+    "effect": "Ruedas dentadas de acero: la base de toda máquina."
+  },
+  "steam_engine": {
+    "name": "Máquina de vapor",
+    "era": "vapor",
+    "ideas": [],
+    "requires": [
+      "gears",
+      "waterwheel"
+    ],
+    "cost": {
+      "iron": 4,
+      "coal": 4
+    },
+    "hours": 10,
+    "effect": "Construye máquinas de vapor donde quieras: dan fuerza a los hornos como una rueda hidráulica (sin río) y quien fabrica junto a ellas trabaja el doble de rápido."
+  },
+  "steamship": {
+    "name": "Barco de vapor",
+    "era": "vapor",
+    "ideas": [],
+    "requires": [
+      "steam_engine",
+      "navigation"
+    ],
+    "cost": {
+      "iron": 4,
+      "coal": 2
+    },
+    "hours": 8,
+    "effect": "Barco de vapor: no depende del viento, el más rápido en el agua."
+  },
+  "mass_steel": {
+    "name": "Acero en masa",
+    "era": "industrial",
+    "ideas": [],
+    "requires": [
+      "steam_engine"
+    ],
+    "cost": {
+      "iron": 4,
+      "coal": 6
+    },
+    "hours": 10,
+    "effect": "Alto horno con fuelles de vapor: 2 hierro + 1 carbón = 3 acero."
+  },
+  "rifle": {
+    "name": "Fusil",
+    "era": "industrial",
+    "ideas": [],
+    "requires": [
+      "mass_steel",
+      "arquebus"
+    ],
+    "cost": {
+      "steel": 2,
+      "gunpowder": 2
+    },
+    "hours": 8,
+    "effect": "Fusil de retrocarga: tira más lejos y más certero que el arcabuz."
+  },
+  "dynamite": {
+    "name": "Dinamita",
+    "era": "industrial",
+    "ideas": [],
+    "requires": [
+      "mass_steel",
+      "saltpeter"
+    ],
+    "cost": {
+      "saltpeter": 3,
+      "sulfur": 2
+    },
+    "hours": 6,
+    "effect": "Tú y tus mineros sacan piedra y mineral el doble de rápido."
+  },
+  "electricity": {
+    "name": "Electricidad",
+    "era": "moderna",
+    "ideas": [],
+    "requires": [
+      "steam_engine",
+      "compass"
+    ],
+    "cost": {
+      "magnetite": 3,
+      "copper": 4
+    },
+    "hours": 12,
+    "effect": "Luz de noche y máquinas eléctricas: tus sabios y artesanos trabajan 1.5 veces más rápido."
+  },
+  "machine_gun": {
+    "name": "Ametralladora",
+    "era": "moderna",
+    "ideas": [],
+    "requires": [
+      "rifle",
+      "electricity"
+    ],
+    "cost": {
+      "steel": 4,
+      "gunpowder": 4
+    },
+    "hours": 12,
+    "effect": "Tus guardias con ametralladora (en tu almacén) disparan tres veces más rápido."
+  }
+}

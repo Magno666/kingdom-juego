@@ -1,0 +1,13 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Godot
+.godot/
+*.import
+export/
+build/
+*.apk
+*.aab

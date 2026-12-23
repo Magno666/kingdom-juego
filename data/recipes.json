@@ -1,0 +1,505 @@
+{
+  "rope": {
+    "name": "Cuerda",
+    "requires": "cordage",
+    "needs": {
+      "fiber": 3
+    },
+    "gives": {
+      "rope": 1
+    },
+    "minutes": 30,
+    "near_fire": false
+  },
+  "pot": {
+    "name": "Vasija",
+    "requires": "pottery",
+    "needs": {
+      "clay": 3
+    },
+    "gives": {
+      "pot_empty": 1
+    },
+    "minutes": 60,
+    "near_fire": true
+  },
+  "salve": {
+    "name": "Ungüento",
+    "requires": "herbalism",
+    "needs": {
+      "herbs": 2
+    },
+    "gives": {
+      "salve": 1
+    },
+    "minutes": 20,
+    "near_fire": false
+  },
+  "jerky": {
+    "name": "Carne seca",
+    "requires": "smoking",
+    "needs": {
+      "meat": 2
+    },
+    "gives": {
+      "jerky": 2
+    },
+    "minutes": 60,
+    "near_fire": true
+  },
+  "leather": {
+    "name": "Cuero",
+    "requires": "tanning",
+    "needs": {
+      "hide": 2
+    },
+    "gives": {
+      "leather": 1
+    },
+    "minutes": 90,
+    "near_fire": false
+  },
+  "leather_armor": {
+    "name": "Armadura de cuero",
+    "requires": "tanning",
+    "needs": {
+      "leather": 3,
+      "rope": 1
+    },
+    "gives": {
+      "leather_armor": 1
+    },
+    "minutes": 120,
+    "near_fire": false
+  },
+  "charcoal": {
+    "name": "Carbón vegetal",
+    "requires": "charcoal",
+    "needs": {
+      "wood": 4
+    },
+    "gives": {
+      "charcoal": 2
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "kiln"
+  },
+  "copper": {
+    "name": "Cobre",
+    "requires": "copper",
+    "needs": {
+      "copper_ore": 2,
+      "charcoal": 2
+    },
+    "gives": {
+      "copper": 1
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "copper_tools": {
+    "name": "Herramientas de cobre",
+    "requires": "copper",
+    "needs": {
+      "copper": 2,
+      "wood": 1
+    },
+    "gives": {
+      "copper_tools": 1
+    },
+    "minutes": 90,
+    "near_fire": false
+  },
+  "tin": {
+    "name": "Estaño",
+    "requires": "bronze",
+    "needs": {
+      "tin_ore": 2,
+      "charcoal": 2
+    },
+    "gives": {
+      "tin": 1
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "bronze": {
+    "name": "Bronce",
+    "requires": "bronze",
+    "needs": {
+      "copper": 2,
+      "tin": 1
+    },
+    "gives": {
+      "bronze": 2
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "bronze_weapons": {
+    "name": "Armas de bronce",
+    "requires": "bronze",
+    "needs": {
+      "bronze": 2,
+      "wood": 1
+    },
+    "gives": {
+      "bronze_weapons": 1
+    },
+    "minutes": 120,
+    "near_fire": false
+  },
+  "obsidian_spear": {
+    "name": "Lanza de obsidiana",
+    "requires": "spear",
+    "needs": {
+      "obsidian": 2,
+      "wood": 1
+    },
+    "gives": {
+      "obsidian_spear": 1
+    },
+    "minutes": 60,
+    "near_fire": false
+  },
+  "salt_meat": {
+    "name": "Carne salada",
+    "requires": "smoking",
+    "needs": {
+      "meat": 2,
+      "salt": 1
+    },
+    "gives": {
+      "jerky": 3
+    },
+    "minutes": 30,
+    "near_fire": false
+  },
+  "copper_coal": {
+    "name": "Cobre (con carbón mineral)",
+    "requires": "copper",
+    "needs": {
+      "copper_ore": 2,
+      "coal": 1
+    },
+    "gives": {
+      "copper": 1
+    },
+    "minutes": 60,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "tin_coal": {
+    "name": "Estaño (con carbón mineral)",
+    "requires": "bronze",
+    "needs": {
+      "tin_ore": 2,
+      "coal": 1
+    },
+    "gives": {
+      "tin": 1
+    },
+    "minutes": 60,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "lime": {
+    "name": "Cal",
+    "requires": "lime",
+    "needs": {
+      "limestone": 2,
+      "charcoal": 1
+    },
+    "gives": {
+      "lime": 2
+    },
+    "minutes": 90,
+    "near_fire": false,
+    "near": "kiln"
+  },
+  "iron": {
+    "name": "Hierro",
+    "requires": "iron",
+    "needs": {
+      "iron_ore": 2,
+      "coal": 2
+    },
+    "gives": {
+      "iron": 1
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace",
+    "water_power": true
+  },
+  "iron_charcoal": {
+    "name": "Hierro (con carbón vegetal)",
+    "requires": "iron",
+    "needs": {
+      "iron_ore": 2,
+      "charcoal": 4
+    },
+    "gives": {
+      "iron": 1
+    },
+    "minutes": 180,
+    "near_fire": false,
+    "near": "furnace",
+    "water_power": true
+  },
+  "iron_tools": {
+    "name": "Herramientas de hierro",
+    "requires": "smithing",
+    "needs": {
+      "iron": 2,
+      "wood": 1
+    },
+    "gives": {
+      "iron_tools": 1
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "iron_weapons": {
+    "name": "Armas de hierro",
+    "requires": "smithing",
+    "needs": {
+      "iron": 3,
+      "wood": 1
+    },
+    "gives": {
+      "iron_weapons": 1
+    },
+    "minutes": 150,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "iron_armor": {
+    "name": "Armadura de hierro",
+    "requires": "smithing",
+    "needs": {
+      "iron": 4,
+      "leather": 2
+    },
+    "gives": {
+      "iron_armor": 1
+    },
+    "minutes": 240,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "chains": {
+    "name": "Cadenas",
+    "requires": "smithing",
+    "needs": {
+      "iron": 2
+    },
+    "gives": {
+      "chains": 1
+    },
+    "minutes": 90,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "steel": {
+    "name": "Acero",
+    "requires": "steel",
+    "needs": {
+      "iron": 2,
+      "coal": 2,
+      "kaolin": 1
+    },
+    "gives": {
+      "steel": 1
+    },
+    "minutes": 180,
+    "near_fire": false,
+    "near": "furnace",
+    "water_power": true
+  },
+  "steel_weapons": {
+    "name": "Armas de acero",
+    "requires": "steel",
+    "needs": {
+      "steel": 2,
+      "wood": 1
+    },
+    "gives": {
+      "steel_weapons": 1
+    },
+    "minutes": 180,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "steel_armor": {
+    "name": "Armadura de acero",
+    "requires": "steel",
+    "needs": {
+      "steel": 3,
+      "leather": 2
+    },
+    "gives": {
+      "steel_armor": 1
+    },
+    "minutes": 300,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "glass": {
+    "name": "Vidrio",
+    "requires": "glass",
+    "needs": {
+      "quartz": 2,
+      "charcoal": 1
+    },
+    "gives": {
+      "glass": 1
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "spyglass": {
+    "name": "Catalejo",
+    "requires": "optics",
+    "needs": {
+      "glass": 2,
+      "copper": 1
+    },
+    "gives": {
+      "spyglass": 1
+    },
+    "minutes": 120,
+    "near_fire": false
+  },
+  "compass": {
+    "name": "Brújula",
+    "requires": "compass",
+    "needs": {
+      "magnetite": 1,
+      "iron": 1
+    },
+    "gives": {
+      "compass": 1
+    },
+    "minutes": 60,
+    "near_fire": false
+  },
+  "gunpowder": {
+    "name": "Pólvora",
+    "requires": "gunpowder",
+    "needs": {
+      "saltpeter": 1,
+      "sulfur": 1,
+      "charcoal": 1
+    },
+    "gives": {
+      "gunpowder": 2
+    },
+    "minutes": 60,
+    "near_fire": false
+  },
+  "arquebus": {
+    "name": "Arcabuz",
+    "requires": "arquebus",
+    "needs": {
+      "iron": 3,
+      "wood": 2
+    },
+    "gives": {
+      "arquebus": 1
+    },
+    "minutes": 240,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "medicine": {
+    "name": "Medicina",
+    "requires": "medicine",
+    "needs": {
+      "quina": 1,
+      "herbs": 1
+    },
+    "gives": {
+      "medicine": 2
+    },
+    "minutes": 40,
+    "near_fire": false
+  },
+  "spear": {
+    "name": "Lanza",
+    "requires": "spear",
+    "needs": {
+      "wood": 1,
+      "flint": 1,
+      "fiber": 1
+    },
+    "gives": {
+      "spear": 1
+    },
+    "minutes": 30,
+    "near_fire": false
+  },
+  "bow": {
+    "name": "Arco",
+    "requires": "bow",
+    "needs": {
+      "wood": 2,
+      "rope": 1,
+      "flint": 1
+    },
+    "gives": {
+      "bow": 1
+    },
+    "minutes": 60,
+    "near_fire": false
+  },
+  "mass_steel": {
+    "name": "Acero en masa",
+    "requires": "mass_steel",
+    "needs": {
+      "iron": 2,
+      "coal": 1
+    },
+    "gives": {
+      "steel": 3
+    },
+    "minutes": 120,
+    "near_fire": false,
+    "near": "furnace",
+    "water_power": true
+  },
+  "rifle": {
+    "name": "Fusil",
+    "requires": "rifle",
+    "needs": {
+      "steel": 2,
+      "wood": 1
+    },
+    "gives": {
+      "rifle": 1
+    },
+    "minutes": 240,
+    "near_fire": false,
+    "near": "furnace"
+  },
+  "machine_gun": {
+    "name": "Ametralladora",
+    "requires": "machine_gun",
+    "needs": {
+      "steel": 4,
+      "gunpowder": 2
+    },
+    "gives": {
+      "machine_gun": 1
+    },
+    "minutes": 360,
+    "near_fire": false,
+    "near": "furnace"
+  }
+}
